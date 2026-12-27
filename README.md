@@ -1,2 +1,2 @@
 # rokori-legacy-port
-legacy port for rokori
+legacy port for rokori 🛹
